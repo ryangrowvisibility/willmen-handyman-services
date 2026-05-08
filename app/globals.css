@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* ── Cool-Grayscale Palette ──────────────────────────────────────── */
+:root {
+  --pearl: oklch(0.97 0.005 240);       /* Background — cool pearl white */
+  --silver: oklch(0.92 0.008 230);      /* Section alt bg */
+  --charcoal: oklch(0.15 0.012 240);    /* Primary text */
+  --charcoal-muted: oklch(0.42 0.010 240); /* Muted text */
+  --steel: oklch(0.52 0.09 235);        /* Accent — steel blue */
+  --steel-light: oklch(0.72 0.07 235);  /* Accent light variant */
+  --steel-dark: oklch(0.38 0.11 235);   /* Accent dark hover */
+  --white: oklch(1 0 0);
+  --card: oklch(0.99 0.003 240);        /* Card surface */
+  --border: oklch(0.88 0.008 230);      /* Subtle border */
+}
+
+@theme inline {
+  --color-pearl: var(--pearl);
+  --color-silver: var(--silver);
+  --color-charcoal: var(--charcoal);
+  --color-charcoal-muted: var(--charcoal-muted);
+  --color-steel: var(--steel);
+  --color-steel-light: var(--steel-light);
+  --color-steel-dark: var(--steel-dark);
+  --font-display: var(--font-manrope);
+  --font-body: var(--font-dm-sans);
+}
+
+html,
+body {
+  background: var(--pearl) !important;
+  color: var(--charcoal) !important;
+  font-family: var(--font-dm-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--silver); }
+::-webkit-scrollbar-thumb { background: var(--steel-light); border-radius: 3px; }
